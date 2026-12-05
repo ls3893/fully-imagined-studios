@@ -1,1 +1,0 @@
-file -> import -> existing projects into workspace -> Select a archive file -> browse for FullyImaginedStudio[v1].zip -> finish
