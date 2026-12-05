@@ -261,6 +261,7 @@ INSERT INTO CLIENT VALUES (7,'Individual','Sophia','Parker','N/A','610-555-0107'
 INSERT INTO CLIENT VALUES (8,'Corporate','Mason','Brooks','Summit Manufacturing','610-555-0108','mason@summitmanufacturing.com','500 Industrial Drive','Bethlehem','PA','18017');
 INSERT INTO CLIENT VALUES (9,'Individual','Isabella','Reed','N/A','610-555-0109','isabella.reed@email.com','33 Oak Lane','Allentown','PA','18103');
 INSERT INTO CLIENT VALUES (10,'Individual','Lucas','Hayes','N/A','610-555-0110','lucas.hayes@email.com','81 Pine Street','Easton','PA','18042');
+INSERT INTO CLIENT VALUES (11,'Individual','Jermaine','Cole','Dreamville Records','610-555-0111','jermaine.cole@email.com','2014 Forest Hills Drive','Fayetteville','NC','28301');
 
 -- Load the STAFF table
 INSERT INTO STAFF VALUES (1,'Daniel','Morgan','610-555-0201','daniel.morgan@fullyimagined.com','Office Manager');
@@ -309,6 +310,7 @@ INSERT INTO INQUIRY VALUES (2007,TO_DATE('2026-05-04','YYYY-MM-DD'),'Portrait','
 INSERT INTO INQUIRY VALUES (2008,TO_DATE('2026-05-06','YYYY-MM-DD'),'Portrait','Fully Imagined Studio, Bethlehem PA',TO_DATE('2026-07-13','YYYY-MM-DD'),'09:00','10:00',400,10,7);
 INSERT INTO INQUIRY VALUES (2009,TO_DATE('2026-05-08','YYYY-MM-DD'),'Portrait','Jacobsburg State Park, Nazareth PA',TO_DATE('2026-07-20','YYYY-MM-DD'),'15:00','16:00',450,3,9);
 INSERT INTO INQUIRY VALUES (2010,TO_DATE('2026-05-10','YYYY-MM-DD'),'Portrait','Fully Imagined Studio, Bethlehem PA',TO_DATE('2026-08-10','YYYY-MM-DD'),'11:00','12:00',600,10,10);
+INSERT INTO INQUIRY VALUES (2011, TO_DATE('2026-12-01','YYYY-MM-DD'),'Event', 'Musikfest, Bethlehem PA',TO_DATE('2027-05-15','YYYY-MM-DD'),'10:00', '16:00', 3500, 4, 11);
 
 -- Load the APPOINTMENT table
 INSERT INTO APPOINTMENT VALUES (3001,TO_DATE('2026-05-02','YYYY-MM-DD'),'10:00',1,2001);
