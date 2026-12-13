@@ -253,14 +253,14 @@ public class Contracts {
         form.setVgap(10);
         form.setPadding(new Insets(20));
         // Add each label and its corresponding input field to the form.
-        form.add(new Label("Contract Date:"), 0, 2);
-        form.add(dateField, 1, 2);
-        form.add(new Label("Date Mailed:"), 0, 2);
-        form.add(mailedField, 1, 2);
+        form.add(new Label("Contract Date:"), 0, 0);
+        form.add(dateField, 1, 0);
+        form.add(new Label("Date Mailed:"), 0, 1);
+        form.add(mailedField, 1, 1);
         form.add(new Label("Date Signed:"), 0, 2);
         form.add(signedField, 1, 2);
-        form.add(new Label("Additional Requests:"), 0, 5);
-        form.add(requestField, 1, 5);
+        form.add(new Label("Additional Requests:"), 0, 3);
+        form.add(requestField, 1, 3);
         
 
         dialog.getDialogPane().setContent(form);
