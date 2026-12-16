@@ -1,0 +1,18 @@
+if condition for the two tables
+-jobs - job id, times (s+e) & dates,
+ 	job type, assigned staff
+-appointment - appointment id, times 
+	& dates, assigned staff
+
+on pop-up window/form (photo(1) sch)
+--choose month, then specific week
+or whole month view
+-drop down for month choice
+--only showing options of months 
+available
+-week simplified to week 1-4
+
+two separate popup windows needed:
+-first asking what type of report
+-second asking for details regarding
+that type of report
